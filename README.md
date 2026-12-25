@@ -112,7 +112,7 @@ to the session that produced it. In the notebook,
 ShiftGhostNet-L appears under its internal name `GS (shift + gate)`; it is identical to `shiftghostnet.py`
 (outputs match exactly).
 
-All run results (per-epoch logs, predictions, raw timings, run manifest) are archived at: **[Zenodo DOI]**
+All run results (per-epoch logs, predictions, raw timings, run manifest) are archived at Zenodo: [doi:10.5281/zenodo.25626179](https://doi.org/10.5281/zenodo.25626179)
 
 ## Citation
 
